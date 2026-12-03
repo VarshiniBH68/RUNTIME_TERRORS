@@ -1,3 +1,7 @@
+# RUNTIME_TERRORS
+
+AI-powered smart agriculture platform for crop recommendations, farming insights and sustainable agriculture.
+
 # AgriSage AI — Smart Farming & Crop Advisory Prototype
 
 AgriSage AI is a responsive React + TypeScript hackathon prototype designed to help farmers, agricultural workers, and extension advisors with accessible, voice-enabled smart farming tools.
