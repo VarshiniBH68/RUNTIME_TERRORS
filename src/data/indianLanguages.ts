@@ -1,0 +1,215 @@
+import type { IndianLanguageOption, ModuleId } from "../types/agri";
+
+// English + all 22 Scheduled Languages of India (Eighth Schedule of the Constitution of India)
+export const INDIAN_LANGUAGES: IndianLanguageOption[] = [
+  { code: "en", name: "English", nativeName: "English", speechLocale: "en-IN", isScheduledIndian: false },
+  { code: "hi", name: "Hindi", nativeName: "हिन्दी", speechLocale: "hi-IN", isScheduledIndian: true },
+  { code: "as", name: "Assamese", nativeName: "অসমীয়া", speechLocale: "as-IN", isScheduledIndian: true },
+  { code: "bn", name: "Bengali", nativeName: "বাংলা", speechLocale: "bn-IN", isScheduledIndian: true },
+  { code: "brx", name: "Bodo", nativeName: "बड़ो", speechLocale: "hi-IN", isScheduledIndian: true },
+  { code: "doi", name: "Dogri", nativeName: "डोगरी", speechLocale: "hi-IN", isScheduledIndian: true },
+  { code: "gu", name: "Gujarati", nativeName: "ગુજરાતી", speechLocale: "gu-IN", isScheduledIndian: true },
+  { code: "kn", name: "Kannada", nativeName: "ಕನ್ನಡ", speechLocale: "kn-IN", isScheduledIndian: true },
+  { code: "ks", name: "Kashmiri", nativeName: "कॉशुर / کٲشُر", speechLocale: "ur-IN", isScheduledIndian: true },
+  { code: "kok", name: "Konkani", nativeName: "कोंकणी", speechLocale: "mr-IN", isScheduledIndian: true },
+  { code: "mai", name: "Maithili", nativeName: "मैथिली", speechLocale: "hi-IN", isScheduledIndian: true },
+  { code: "ml", name: "Malayalam", nativeName: "മലയാളം", speechLocale: "ml-IN", isScheduledIndian: true },
+  { code: "mni", name: "Manipuri (Meitei)", nativeName: "মৈতৈলোন্", speechLocale: "bn-IN", isScheduledIndian: true },
+  { code: "mr", name: "Marathi", nativeName: "मराठी", speechLocale: "mr-IN", isScheduledIndian: true },
+  { code: "ne", name: "Nepali", nativeName: "नेपाली", speechLocale: "ne-NP", isScheduledIndian: true },
+  { code: "or", name: "Odia", nativeName: "ଓଡ଼ିଆ", speechLocale: "or-IN", isScheduledIndian: true },
+  { code: "pa", name: "Punjabi", nativeName: "ਪੰਜਾਬੀ", speechLocale: "pa-IN", isScheduledIndian: true },
+  { code: "sa", name: "Sanskrit", nativeName: "संस्कृतम्", speechLocale: "hi-IN", isScheduledIndian: true },
+  { code: "sat", name: "Santali", nativeName: "ᱥᱟᱱᱛᱟᱲᱤ", speechLocale: "hi-IN", isScheduledIndian: true },
+  { code: "sd", name: "Sindhi", nativeName: "सिन्धी / سنڌي", speechLocale: "hi-IN", isScheduledIndian: true },
+  { code: "ta", name: "Tamil", nativeName: "தமிழ்", speechLocale: "ta-IN", isScheduledIndian: true },
+  { code: "te", name: "Telugu", nativeName: "తెలుగు", speechLocale: "te-IN", isScheduledIndian: true },
+  { code: "ur", name: "Urdu", nativeName: "اردو", speechLocale: "ur-IN", isScheduledIndian: true },
+];
+
+export interface LocalizedUiStrings {
+  welcomeHeadline: string;
+  navLabels: Partial<Record<ModuleId, string>>;
+  voicePromptHint: string;
+}
+
+const LOCALIZED_UI_MAP: Record<string, LocalizedUiStrings> = {
+  en: {
+    welcomeHeadline: "Welcome to your AgriSage field workspace",
+    navLabels: {
+      dashboard: "Dashboard",
+      recommend: "Crop Advisor",
+      soil: "Soil Photo Rate",
+      assistant: "AI Assistant",
+      health: "Crop Health",
+      weather: "Weather & Water",
+      departments: "Agri Dept Nearby",
+      schemes: "Schemes, Loans & Biotech",
+      labour: "Labour Work Board",
+      tips: "Farming Tips",
+      about: "About",
+    },
+    voicePromptHint: "Tap microphone and speak your farming question clearly.",
+  },
+  hi: {
+    welcomeHeadline: "एग्रीसेज किसान कार्यक्षेत्र में आपका स्वागत है",
+    navLabels: {
+      dashboard: "डैशबोर्ड",
+      recommend: "फसल सलाहकार",
+      soil: "मिट्टी फोटो जांच",
+      assistant: "एआई सहायक",
+      health: "फसल स्वास्थ्य",
+      weather: "मौसम और सिंचाई",
+      departments: "नजदीकी कृषि विभाग",
+      schemes: "योजनाएं, ऋण और बायोटेक",
+      labour: "श्रमिक कार्य बोर्ड",
+      tips: "खेती सुझाव",
+      about: "परिचय",
+    },
+    voicePromptHint: "माइक दबाएं और अपना खेती से जुड़ा प्रश्न बोलें।",
+  },
+  ta: {
+    welcomeHeadline: "அக்ரிசேஜ் விவசாய பணிமையத்திற்கு வரவேற்கிறோம்",
+    navLabels: {
+      dashboard: "முகப்பு பலகை",
+      recommend: "பயிர் ஆலோசனை",
+      soil: "மண் புகைப்பட மதிப்பீடு",
+      assistant: "ஏஐ உதவியாளர்",
+      health: "பயிர் நலம்",
+      weather: "வானிலை & பாசனம்",
+      departments: "அருகிலுள்ள வேளாண் துறை",
+      schemes: "திட்டங்கள், கடன் & பயோடெக்",
+      labour: "தொழிலாளர் வேலை பலகை",
+      tips: "விவசாய குறிப்புகள்",
+      about: "எங்களை பற்றி",
+    },
+    voicePromptHint: "மைக் பொத்தானை அழுத்தி உங்கள் கேள்வியை தமிழில் பேசவும்.",
+  },
+  te: {
+    welcomeHeadline: "అగ్రిసేజ్ రైతు కార్యక్షేత్రానికి స్వాగతం",
+    navLabels: {
+      dashboard: "డ్యాష్‌బోర్డ్",
+      recommend: "పంట సలహాదారు",
+      soil: "మట్టి ఫోటో అంచనా",
+      assistant: "ఏఐ సహాయకుడు",
+      health: "పంట ఆరోగ్యం",
+      weather: "వాతావరణం & నీటిపారుదల",
+      departments: "సమీప వ్యవసాయ శాఖ",
+      schemes: "పథకాలు, రుణాలు & బయోటెక్",
+      labour: "కూలీల పని బోర్డు",
+      tips: "వ్యవసాయ చిట్కాలు",
+      about: "గురించి",
+    },
+    voicePromptHint: "మైక్ నొక్కి మీ వ్యవసాయ ప్రశ్నను మాట్లాడండి.",
+  },
+  bn: {
+    welcomeHeadline: "এগ্রিসেজ কৃষক কর্মক্ষেত্রে আপনাকে স্বাগতম",
+    navLabels: {
+      dashboard: "ড্যাশবোর্ড",
+      recommend: "ফসল পরামর্শ",
+      soil: "মাটির ছবি পরীক্ষা",
+      assistant: "এআই সহায়ক",
+      health: "ফসলের স্বাস্থ্য",
+      weather: "আবহাওয়া ও সেচ",
+      departments: "নিকটস্থ কৃষি দপ্তর",
+      schemes: "প্রকল্প, ঋণ ও বায়োটেক",
+      labour: "শ্রমিক কাজের বোর্ড",
+      tips: "চাষের টিপস",
+      about: "সম্পর্কে",
+    },
+    voicePromptHint: "মাইক বোতামে ট্যাপ করে আপনার প্রশ্ন বলুন।",
+  },
+  mr: {
+    welcomeHeadline: "अ‍ॅग्रीसेज शेतकरी कार्यक्षेत्रात आपले स्वागत आहे",
+    navLabels: {
+      dashboard: "डॅशबोर्ड",
+      recommend: "पीक सल्लागार",
+      soil: "माती फोटो तपासणी",
+      assistant: "एआय सहाय्यक",
+      health: "पीक आरोग्य",
+      weather: "हवामान व सिंचन",
+      departments: "जवळचा कृषी विभाग",
+      schemes: "योजना, कर्ज व बायोटेक",
+      labour: "शेतमजूर काम बोर्ड",
+      tips: "शेती टिप्स",
+      about: "माहिती",
+    },
+    voicePromptHint: "माइक दाबा आणि तुमचा शेतीचा प्रश्न मराठीत बोला.",
+  },
+  kn: {
+    welcomeHeadline: "ಅಗ್ರಿಸೇಜ್ ರೈತ ಕಾರ್ಯಕ್ಷೇತ್ರಕ್ಕೆ ಸ್ವಾಗತ",
+    navLabels: {
+      dashboard: "ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
+      recommend: "ಬೆಳೆ ಸಲಹೆಗಾರ",
+      soil: "ಮಣ್ಣಿನ ಫೋಟೋ ಅಂದಾಜು",
+      assistant: "ಎಐ ಸಹಾಯಕ",
+      health: "ಬೆಳೆ ಆರೋಗ್ಯ",
+      weather: "ಹವಾಮಾನ ಮತ್ತು ನೀರಾವರಿ",
+      departments: "ಹತ್ತಿರದ ಕೃಷಿ ಇಲಾಖೆ",
+      schemes: "ಯೋಜನೆಗಳು, ಸಾಲ ಮತ್ತು ಬಯೋಟೆಕ್",
+      labour: "ಕಾರ್ಮಿಕರ ಕೆಲಸದ ಮಂಡಳಿ",
+      tips: "ಕೃಷಿ ಸಲಹೆಗಳು",
+      about: "ಬಗ್ಗೆ",
+    },
+    voicePromptHint: "ಮೈಕ್ ಒತ್ತಿ ನಿಮ್ಮ ಕೃಷಿ ಪ್ರಶ್ನೆಯನ್ನು ಕನ್ನಡದಲ್ಲಿ ಮಾತನಾಡಿ.",
+  },
+  pa: {
+    welcomeHeadline: "ਐਗਰੀਸੇਜ ਕਿਸਾਨ ਵਰਕਸਪੇਸ ਵਿੱਚ ਜੀ ਆਇਆਂ ਨੂੰ",
+    navLabels: {
+      dashboard: "ਡੈਸ਼ਬੋਰਡ",
+      recommend: "ਫਸਲ ਸਲਾਹਕਾਰ",
+      soil: "ਮਿੱਟੀ ਫੋਟੋ ਜਾਂਚ",
+      assistant: "ਏਆਈ ਸਹਾਇਕ",
+      health: "ਫਸਲ ਸਿਹਤ",
+      weather: "ਮੌਸਮ ਅਤੇ ਸਿੰਚਾਈ",
+      departments: "ਨੇੜਲਾ ਖੇਤੀਬਾੜੀ ਵਿਭਾਗ",
+      schemes: "ਸਕੀਮਾਂ, ਕਰਜ਼ੇ ਅਤੇ ਬਾਇਓਟੈਕ",
+      labour: "ਮਜ਼ਦੂਰ ਕੰਮ ਬੋਰਡ",
+      tips: "ਖੇਤੀ ਸੁਝਾਅ",
+      about: "ਜਾਣਕਾਰੀ",
+    },
+    voicePromptHint: "ਮਾਈਕ ਦਬਾਓ ਅਤੇ ਆਪਣਾ ਖੇਤੀ ਸਵਾਲ ਬੋਲੋ।",
+  },
+  gu: {
+    welcomeHeadline: "એગ્રીસેજ ખેડૂત વર્કસ્પેસમાં આપનું સ્વાગત છે",
+    navLabels: {
+      dashboard: "ડેશબોર્ડ",
+      recommend: "પાક સલાહકાર",
+      soil: "માટી ફોટો તપાસ",
+      assistant: "એઆઈ સહાયક",
+      health: "પાક આરોગ્ય",
+      weather: "હવામાન અને સિંચાઈ",
+      departments: "નજીકનો કૃષિ વિભાગ",
+      schemes: "યોજનાઓ, લોન અને બાયોટેક",
+      labour: "મજૂર કામ બોર્ડ",
+      tips: "ખેતી ટિપ્સ",
+      about: "વિશે",
+    },
+    voicePromptHint: "માઇક દબાવો અને તમારો ખેતીનો પ્રશ્ન બોલો.",
+  },
+  ml: {
+    welcomeHeadline: "അഗ്രിസേജ് കർഷക വർക്ക്‌സ്‌പേസിലേക്ക് സ്വാഗതം",
+    navLabels: {
+      dashboard: "ഡാഷ്‌ബോർഡ്",
+      recommend: "വിള ഉപദേശം",
+      soil: "മണ്ണ് ഫോട്ടോ പരിശോധന",
+      assistant: "എഐ സഹായി",
+      health: "വിള ആരോഗ്യം",
+      weather: "കാലാവസ്ഥയും ജലസേചനവും",
+      departments: "അടുത്തുള്ള കൃഷി വകുപ്പ്",
+      schemes: "പദ്ധതികൾ, വായ്പ, ബയോടെക്",
+      labour: "തൊഴിലാളി ജോലി ബോർഡ്",
+      tips: "കൃഷി ടിപ്പുകൾ",
+      about: "വിവരങ്ങൾ",
+    },
+    voicePromptHint: "മൈക്ക് അമർത്തി നിങ്ങളുടെ കാർഷിക ചോദ്യം സംസാരിക്കുക.",
+  },
+};
+
+export function getLanguageOption(code: string): IndianLanguageOption {
+  return INDIAN_LANGUAGES.find((l) => l.code === code) ?? INDIAN_LANGUAGES[0];
+}
+
+export function getLocalizedUi(code: string): LocalizedUiStrings {
+  return LOCALIZED_UI_MAP[code] ?? LOCALIZED_UI_MAP.en;
+}

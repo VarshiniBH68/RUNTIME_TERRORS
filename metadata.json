@@ -1,0 +1,6 @@
+{
+  "name": "AgriSage AI",
+  "description": "Smart farming and crop advisory prototype with 22-language Indian translation, voice assistant, multi-crop recommendations, camera-based crop & soil screening, nearest agri department locator, schemes/loans/biotech hub, and farm labour exchange.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
